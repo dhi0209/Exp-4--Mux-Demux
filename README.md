@@ -178,10 +178,12 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ## Output
 ### Mux1to2
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b3df463f-7a0f-407f-996b-7c611451dba7" />
+<img width="1917" height="1007" alt="DE EXP-4(i)" src="https://github.com/user-attachments/assets/404d74dd-c0fb-453e-b7ab-30ec2a805805" />
+
 
 ### Demux2to1
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4210c14c-e178-43b7-a456-1988ca53141f" />
+<img width="1895" height="1011" alt="DE EXP-4(ii)" src="https://github.com/user-attachments/assets/c1ebb3a3-40cc-49c5-8b4a-c28e93519b1b" />
+
 
 
 
